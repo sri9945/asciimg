@@ -1,0 +1,6 @@
+{
+  "name": "GlyphPress",
+  "description": "High-resolution photo, GIF, and video to ASCII art studio with custom character sets, precision tonal controls, and high-res PNG, animated GIF, and video export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
